@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirection</title>
+  <!-- Redirection immédiate vers inventory_item.html -->
+  <meta http-equiv="refresh" content="0; url=inventory_item.html">
+  <script>
+    // Fallback JS pour redirection plus propre
+    (function(){
+      try {
+        window.location.replace('inventory_item.html');
+      } catch (e) {
+        window.location.href = 'inventory_item.html';
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Si vous n'êtes pas redirigé automatiquement, cliquez sur <a href="inventory_item.html">inventory_item.html</a>.</p>
+</body>
+</html>
